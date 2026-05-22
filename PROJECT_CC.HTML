@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hello World</title>
+
+    <style>
+        body{
+            margin:0;
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            /* Mengubah gradasi menjadi nuansa merah */
+            background: linear-gradient(to right, #ff416c, #ff4b2b);
+            overflow:hidden;
+        }
+
+        h1{
+            color: white;
+            font-size:70px;
+            font-family:Arial;=
+            animation: gerak 2s infinite alternate;
+        }
+
+        @keyframes gerak{
+            from{
+                transform: translateY(0px);
+            }
+            to{
+                transform: translateY(-20px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Hello World</h1>
+</body>
+</html>
